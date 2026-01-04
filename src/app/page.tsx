@@ -1,3 +1,5 @@
+import HealthGuidePage from '@/components/health-guide-page';
+
 export default function Home() {
-  return <></>;
+  return <HealthGuidePage />;
 }
